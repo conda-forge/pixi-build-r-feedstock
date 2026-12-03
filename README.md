@@ -218,8 +218,5 @@ In order to produce a uniquely identifiable distribution:
 Feedstock Maintainers
 =====================
 
-* [@Hofer-Julian](https://github.com/Hofer-Julian/)
-* [@baszalmstra](https://github.com/baszalmstra/)
-* [@lucascolley](https://github.com/lucascolley/)
-* [@ruben-arts](https://github.com/ruben-arts/)
+* [@conda-forge/pixi](https://github.com/orgs/conda-forge/teams/pixi/)
 
